@@ -1,6 +1,6 @@
 _tldr version_
 
-1. Clone or the code here: [https://github.com/psrc/travel-studies/tree/master/2019/story_maker](https://github.com/psrc/travel-studies/tree/master/2019/story_maker)
+1. Clone or copy the code here: [https://github.com/psrc/travel-studies/tree/master/2019/story_maker](https://github.com/psrc/travel-studies/tree/master/2019/story_maker)
 2. Create a file like this template and fill in the variables you want: [https://github.com/psrc/travel-studies/blob/master/2019/story_maker/telework.R](https://github.com/psrc/travel-studies/blob/master/2019/story_maker/telework.R)
 
 # What is the Story Maker Script?
