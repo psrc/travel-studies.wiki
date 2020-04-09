@@ -36,7 +36,7 @@ source('travel_crosstab.R')
 4. Start summarizing!
 
 I've created a simple template here you can use if you'd like.
-
+For your ease of use, I have checked in the codebook here: 
 
 There are two functions that you can use: 
 **summarize_simple_tables** and **summarize_cross_tables**
@@ -52,7 +52,7 @@ _example use_:
 race_data <-c('race_category')
 summarize_simple_tables(race_data)
 
-_example output:_
+_example output (partial because the table is big):_
 
 |    | How often telecommutes | sample_count Region | estimate Region  | share Region       | hhid Region | in Region            | MOE Region         | N_HH Region | total Region    | estMOE Region    | sample_count Seattle | estimate Seattle | share Seattle      | hhid Seattle | in Seattle           | MOE Seattle        | N_HH Seattle | total Seattle    | estMOE Seattle   |
 |----|------------------------|---------------------|------------------|--------------------|-------------|----------------------|--------------------|-------------|-----------------|------------------|----------------------|------------------|--------------------|--------------|----------------------|--------------------|--------------|------------------|------------------|
@@ -68,6 +68,7 @@ _example output:_
 | 10 | Not applicable         | 423                 | 147448.673250956 | 0.075735265906842  | 347         | 0.000201727479552916 | 0.023364066488032  | 347         | 1946895.8283229 | 45487.4035782084 | 216                  | 13129.0585215476 | 0.0469846016993449 | 178          | 0.00025155645450842  | 0.0260905740605903 | 178          | 279433.219537766 | 7290.57310933928 |
 
 ## summarize_cross_tables
+
 
 
 
