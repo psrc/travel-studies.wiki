@@ -21,16 +21,31 @@ source('travel_crosstab.R')
 3. In this .R file, next set the directories where you are running the code, for example:
 
 #where you are running your R code
-**wrkdir **<- "C:/Users/SChildress/Documents/GitHub/travel-studies/2019/story_maker"
+
+**wrkdir**<- "C:/Users/SChildress/Documents/GitHub/travel-studies/2019/story_maker"
 
 #where you want to output tables
-**file_loc **<- 'C:/Users/SChildress/Documents/HHSurvey/race_story'
+
+**file_loc**<- 'C:/Users/SChildress/Documents/HHSurvey/race_story'
 
 4. Start summarizing!
+
+I've created a simple template here you can use if you'd like.
+
 
 There are two functions that you can use: 
 **summarize_simple_tables** and **summarize_cross_tables**
 
+## summarize_simple_tables
+
+_function input:_ a list of variable names from the survey
+
+_function output:_a set of single dimension tables in csv form to your output directory that includes, sample counts, weighted estimates, shares, and margin of error
+
+_example use_: 
+
+race_data <-c('race_category')
+summarize_simple_tables(race_data)
 
 
 
