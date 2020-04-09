@@ -11,3 +11,26 @@ The code for story making specifically is in this directory: [https://github.com
 
 You need R installed, and it is recommended to use RStudio to help you navigate the code. The code uses the following libraries: data.table, tidyverse, DT, openxlsx, odbc, DBI.
 
+# How do I use the script?
+1. Create an R project in the local directory where you have downloaded the code that originages here: https://github.com/psrc/travel-studies/tree/master/2019/story_maker
+2. Make a new .R file to do your work. At the top of the file, source these two .R files:
+  
+source('global.R')
+source('travel_crosstab.R')
+
+3. In this .R file, next set the directories where you are running the code, for example:
+
+#where you are running your R code
+**wrkdir **<- "C:/Users/SChildress/Documents/GitHub/travel-studies/2019/story_maker"
+
+#where you want to output tables
+**file_loc **<- 'C:/Users/SChildress/Documents/HHSurvey/race_story'
+
+4. Start summarizing!
+
+There are two functions that you can use: 
+**summarize_simple_tables** and **summarize_cross_tables**
+
+
+
+
