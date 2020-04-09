@@ -1,3 +1,8 @@
+_tldr version_
+
+1. Clone or the code here: [https://github.com/psrc/travel-studies/tree/master/2019/story_maker](https://github.com/psrc/travel-studies/tree/master/2019/story_maker)
+2. Create a file like this template and fill in the variables you want: [https://github.com/psrc/travel-studies/blob/master/2019/story_maker/telework.R](https://github.com/psrc/travel-studies/blob/master/2019/story_maker/telework.R)
+
 # What is the Story Maker Script?
 
 The story maker script allows you to create one, two, or three dimensional tables using fields from the household travel survey. It is built for people with at least an introductory to intermediate knowledge of both travel survey and R. The code connects to data of your choosing, but currently is set to the 2017/2019 data on Elmer. It takes care of any weighting or joining for you.  You simply feed in where you want the tables to output, where the code is running, and which data items you want to summarize. It uses similar functions from the Shiny App Data Explorer, but you don't need to click through so much to get what you want; you can just type.
