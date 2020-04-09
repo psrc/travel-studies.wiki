@@ -36,7 +36,7 @@ source('travel_crosstab.R')
 4. Start summarizing!
 
 I've created a simple template here you can use if you'd like.
-For your ease of use, I have checked in the codebook here: 
+For your ease of use, I have checked in the codebook here: [https://github.com/psrc/travel-studies/blob/master/2019/story_maker/Combined_Codebook_022020.xlsx](https://github.com/psrc/travel-studies/blob/master/2019/story_maker/Combined_Codebook_022020.xlsx)
 
 There are two functions that you can use: 
 **summarize_simple_tables** and **summarize_cross_tables**
@@ -50,6 +50,8 @@ _function output:_ a set of single dimension tables in csv form to your output d
 _example use_: 
 
 race_data <-c('race_category')
+
+
 summarize_simple_tables(race_data)
 
 _example output (partial because the table is big):_
@@ -68,6 +70,30 @@ _example output (partial because the table is big):_
 | 10 | Not applicable         | 423                 | 147448.673250956 | 0.075735265906842  | 347         | 0.000201727479552916 | 0.023364066488032  | 347         | 1946895.8283229 | 45487.4035782084 | 216                  | 13129.0585215476 | 0.0469846016993449 | 178          | 0.00025155645450842  | 0.0260905740605903 | 178          | 279433.219537766 | 7290.57310933928 |
 
 ## summarize_cross_tables
+_function input:_ two lists of variable names from the survey, and optionally, a third list of variable names, with one variable value (for creating three-dimensional data summaries)
+
+_function output:_ a set of two dimension tables in csv form to your output directory that includes, sample counts, weighted estimates, shares, and margin of error
+
+_example use_: 
+
+**2- dimensional summary**
+
+telecommute_data <-c('telecommute_freq')
+age_cat <-c('age_category')
+summarize_cross_tables(age_cat, telecommute_data)
+
+**3- dimensional summary**
+
+#Person Race by Trip Mode by Household Income
+
+race_data <-c('race_category')
+mode<-c('mode_simple')
+inc<-c('hhincome_broad')
+
+incomes<-values.lu[variable=='hhincome_broad'][['value_text']]
+for(this_income in incomes){
+  summarize_cross_tables(race_data,mode,inc, this_income)
+}
 
 
 
