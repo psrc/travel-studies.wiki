@@ -11,7 +11,7 @@ The code for story making specifically is in this directory: [https://github.com
 
 You need R installed, and it is recommended to use RStudio to help you navigate the code. The code uses the following libraries: data.table, tidyverse, DT, openxlsx, odbc, DBI.
 
-# How do I use the script?
+## How do I use the script?
 1. Create an R project in the local directory where you have downloaded the code that originages here: https://github.com/psrc/travel-studies/tree/master/2019/story_maker
 2. Make a new .R file to do your work. At the top of the file, source these two .R files:
   
