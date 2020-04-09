@@ -21,6 +21,7 @@ You need R installed, and it is recommended to use RStudio to help you navigate 
 2. Make a new .R file to do your work. At the top of the file, source these two .R files:
   
 source('global.R')
+
 source('travel_crosstab.R')
 
 3. In this .R file, next set the directories where you are running the code, for example:
