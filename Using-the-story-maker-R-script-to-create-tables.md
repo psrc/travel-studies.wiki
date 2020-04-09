@@ -5,3 +5,5 @@ The story maker script allows you to create one, two, or three dimensional table
 ## Where is the code?
 The code is part of this repository: [https://github.com/psrc/travel-studies](https://github.com/psrc/travel-studies)
 To get started, clone or download the repository.
+The code for story making specifically is in this directory: [https://github.com/psrc/travel-studies/tree/master/2019/story_maker](https://github.com/psrc/travel-studies/tree/master/2019/story_maker)
+
