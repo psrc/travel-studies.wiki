@@ -1,6 +1,6 @@
 Welcome to the travel-studies wiki!
 
-[[Using the story maker R script to create tables]]
+[[Summarizing Data with travelSurveyTools]]
 
 [[Notes about data cleaning comparison]]
 
